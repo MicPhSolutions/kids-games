@@ -1,0 +1,65 @@
+<!doctype html>
+<!--
+  Learning games for children. © Michael Philip Solutions. All rights reserved.
+  Free for personal family use. Please do not sell, re-brand or remove the credit.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning Games for Kids</title>
+<meta name="description" content="Free, fun practice games for children: telling time and French verbs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2B2D42;--soft:#6B6F86;--line:#E6E3F5;--blue:#3D8BFD}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Fredoka',system-ui,sans-serif;color:var(--ink);
+  background:radial-gradient(circle at 10% 10%,#FFF3D6 0,transparent 40%),radial-gradient(circle at 90% 20%,#E3F0FF 0,transparent 40%),radial-gradient(circle at 50% 100%,#FDE7F3 0,transparent 45%),#FFFBF4;
+  padding:28px 16px 70px}
+.wrap{max-width:760px;margin:0 auto;text-align:center}
+h1{font-size:44px;margin:10px 0 4px;font-weight:700}
+h1 span{color:var(--blue)}
+.sub{font-size:19px;color:var(--soft);margin:0 0 26px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.game{display:block;text-decoration:none;color:var(--ink);background:#fff;border-radius:26px;padding:26px 20px;box-shadow:0 6px 0 var(--line);transition:transform .15s}
+.game:hover{transform:translateY(-4px)}
+.game .e{font-size:64px;line-height:1}
+.game .n{font-size:28px;font-weight:600;margin:10px 0 4px}
+.game .d{font-size:16px;color:var(--soft)}
+.game .go{display:inline-block;margin-top:14px;font-weight:600;color:#fff;padding:10px 22px;border-radius:999px}
+.time .go{background:#FF8A3D} .fr .go{background:#3D8BFD}
+.how{margin:28px auto 0;max-width:560px;font-size:15px;color:var(--soft)}
+.credit{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:6px 8px;flex-wrap:wrap;
+  padding:5px 12px calc(5px + env(safe-area-inset-bottom));background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  border-top:1px solid var(--line);font-size:13px;font-weight:300;color:var(--soft)}
+.credit .cr3{display:inline-flex;gap:8px}
+.cbtn{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#fff}
+.cbtn.wa{box-shadow:0 0 0 1.5px #25D366} .cbtn.em{box-shadow:0 0 0 1.5px #EA4335}
+@media (max-width:560px){ h1{font-size:34px} .credit{font-size:11.5px} .cbtn{width:28px;height:28px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Learning <span>Games</span> 🎈</h1>
+  <p class="sub">Free, fun practice for Primary kids. Pick a game!</p>
+  <div class="games">
+    <a class="game time" href="Time-Quest.html"><div class="e">⏰</div><div class="n">Time Quest</div><div class="d">AM &amp; PM, noon &amp; midnight, minutes before and after, how long</div><span class="go">Play ➜</span></a>
+    <a class="game fr" href="French-Verb-Quest.html"><div class="e">🇫🇷</div><div class="n">French Verb Quest</div><div class="d">être, avoir, aller, faire, -ER verbs, family, masculine &amp; feminine, spelling</div><span class="go">Jouer ➜</span></a>
+  </div>
+  <p class="how">Each game asks for your children's names the first time, and keeps their progress on this phone or computer.</p>
+</div>
+<footer class="credit">
+  <span>&copy; Copyrights: Michael Philip Solutions</span>
+  <span>&middot; Want a custom game for your kids? Contact us:</span>
+  <span class="cr3">
+    <a class="cbtn wa" href="https://wa.me/201207566822" target="_blank" rel="noopener" aria-label="Contact us on WhatsApp" title="WhatsApp"><svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="#25D366" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3z"/><path fill="#fff" d="M12.2 10.2c-.3-.6-.6-.6-.9-.6h-.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4.1 6.4 5.6 3.1 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.4-1.2c-.3-.1-.6-.2-.8.2-.2.4-.9 1.2-1.1 1.4-.2.2-.4.3-.8.1-.4-.2-1.5-.6-2.9-1.8-1.1-1-1.8-2.1-2-2.5-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.3.1-.5 0-.7l-1.1-2.7z"/></svg></a>
+    <a class="cbtn em" id="mailLink" href="mailto:michaelphilipofficial@gmail.com" target="_blank" rel="noopener" aria-label="Contact us by email" title="Email"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5" fill="#fff" stroke="#EA4335" stroke-width="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="#EA4335" stroke-width="2" stroke-linejoin="round"/></svg></a>
+  </span>
+</footer>
+<script>
+(function(){ var a=document.getElementById('mailLink'), to='michaelphilipofficial@gmail.com', su=encodeURIComponent('Custom game for my kids');
+  a.href=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)?'mailto:'+to+'?subject='+su:'https://mail.google.com/mail/?view=cm&fs=1&to='+to+'&su='+su; })();
+</script>
+</body>
+</html>
